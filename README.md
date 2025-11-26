@@ -1,6 +1,6 @@
 # Mythical Marketplace - Phase 1 MVP
 
-A decentralized marketplace for Uruguoin (0uro) tokens on COTI Mainnet with escrow, cashback rewards, and multi-listing support.
+A decentralized marketplace for Urodin (0uro) tokens on COTI Mainnet with escrow, cashback rewards, and multi-listing support.
 
 ## Project Structure
 
